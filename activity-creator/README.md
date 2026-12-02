@@ -51,6 +51,10 @@ Content Engine                     Game Template Engine
   hint when the content is a bare list; Flashcards and Wheel always work.
 - Quiz distractors are pulled from the *other* answers in the same activity — same topic,
   so they're plausible, with no API round-trip.
+- **✨ Remix** (`js/remix.js`) regenerates the content itself, one tap, from the picker or
+  mid-game: math patterns mint brand-new problems in the teacher's difficulty band,
+  starter packs swap in words from an extended pool, and everything else alternates
+  between flipped (answers become questions) and reshuffled variants.
 - The wheel's winning-slice math is exact: the face is a `CircleGeometry` looking straight
   at the camera, the whole wheel group rotates only about Z, and the winner is
   `round(rotation / sliceAngle) mod n`. It freezes after landing so the result can't drift.
