@@ -14,8 +14,9 @@ import quiz from './games/quiz.js';
 import memory from './games/memory.js';
 import match from './games/match.js';
 import maze from './games/maze.js';
+import invaders from './games/invaders.js';
 
-const GAMES = [flashcards, quiz, maze, match, memory, wheel];
+const GAMES = [flashcards, quiz, maze, invaders, match, memory, wheel];
 const STORE_KEY = 'activity-creator:saved';
 
 /* ---------- state ---------- */
